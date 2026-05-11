@@ -1,4 +1,3 @@
-import { createFileRoute } from "@tanstack/react-router";
 import { Hero } from "@/components/Hero";
 import { Scripture } from "@/components/Scripture";
 import { Details } from "@/components/Details";
@@ -9,19 +8,7 @@ import { ThemeProvider } from "@/components/ThemeProvider";
 import { ThemePicker } from "@/components/ThemePicker";
 import { Toaster } from "@/components/ui/sonner";
 
-export const Route = createFileRoute("/")({
-  head: () => ({
-    meta: [
-      { title: "Hasset & Henok — A Sacred Union · June 14, 2026" },
-      { name: "description", content: "Join us in celebrating the holy matrimony of Hasset & Henok. A digital wedding invitation blessed with love, faith, and grace." },
-      { property: "og:title", content: "Hasset & Henok — A Sacred Union" },
-      { property: "og:description", content: "What God has joined together, let no one separate. June 14, 2026." },
-    ],
-  }),
-  component: Index,
-});
-
-function Index() {
+export default function App() {
   return (
     <ThemeProvider>
       <main className="relative">
